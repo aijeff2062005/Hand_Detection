@@ -1,0 +1,13 @@
+[project]
+name = "flappy-hand-control"
+version = "0.1.0"
+description = "Flappy Bird điều khiển bằng cử chỉ tay - OpenCV + MediaPipe + Pygame"
+requires-python = ">=3.10"
+dependencies = [
+    "pygame>=2.5.0",
+    "opencv-python>=4.8.0",
+    "mediapipe==0.10.14",
+]
+
+[tool.uv]
+package = false
